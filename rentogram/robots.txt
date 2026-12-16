@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# Staging V3 (noindex). Switch to Allow: / and uncomment Sitemap after Razvan approves go-live.
+# Sitemap: https://rentogram.com/sitemap.xml
